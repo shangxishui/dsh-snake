@@ -8,7 +8,7 @@
 
 ## 在线试玩
 
-> 待发布：在线试玩链接将在正式发布后补充。
+[https://w183-a11y.github.io/dsh-snake/](https://w183-a11y.github.io/dsh-snake/)
 
 ## 游戏截图
 

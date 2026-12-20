@@ -8,7 +8,7 @@
 
 ## 在线试玩
 
-[https://w183-a11y.github.io/dsh-snake/](https://w183-a11y.github.io/dsh-snake/)
+[https://shangxishui.github.io/dsh-snake/](https://shangxishui.github.io/dsh-snake/)
 
 ## 游戏截图
 
